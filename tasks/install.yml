@@ -15,6 +15,7 @@
     dest: "~{{ item.username }}/.oh-my-zsh"
     repo: https://github.com/ohmyzsh/ohmyzsh.git
     single_branch: true
+    umask: "0022"
     update: "{{ oh_my_zsh_update }}"
   loop: "{{ oh_my_zsh_users }}"
   loop_control:
