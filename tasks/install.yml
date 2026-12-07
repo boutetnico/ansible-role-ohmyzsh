@@ -13,9 +13,9 @@
     clone: true
     depth: 1
     dest: "~{{ item.username }}/.oh-my-zsh"
-    repo: https://github.com/robbyrussell/oh-my-zsh.git
+    repo: https://github.com/ohmyzsh/ohmyzsh.git
     single_branch: true
-    update: false
+    update: "{{ oh_my_zsh_update }}"
   loop: "{{ oh_my_zsh_users }}"
   loop_control:
     label: "{{ item.username }}"

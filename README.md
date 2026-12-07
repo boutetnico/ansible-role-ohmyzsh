@@ -26,6 +26,7 @@ Role Variables
 |------------------------------|----------|--------------- |-----------|----------------------------------------------|
 | oh_my_zsh_theme              | yes      | `robbyrussell` | string    | Default theme.                               |
 | oh_my_zsh_custom_themes      | no       |                | string    | Local path to themes files to install.       |
+| oh_my_zsh_update             | yes      | `false`        | bool      | Pull the latest oh-my-zsh on each run.       |
 | oh_my_zsh_plugins            | yes      | `[git]`        | list      | Default plugins.                             |
 | oh_my_zsh_users              | yes      | `[]`           | list      | Users to configure. See `defaults/main.yml`. |
 | oh_my_zsh_alias              | yes      | `[]`           | list      | Default alias.                               |
